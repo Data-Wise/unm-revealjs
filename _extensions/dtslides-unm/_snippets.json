@@ -1,0 +1,19 @@
+{
+  "UNM theme format": {
+    "prefix": "unm-theme",
+    "body": [
+      "format:",
+      "  dtslides-unm-revealjs:",
+      "    slide-number: ${1|true,c/t|}",
+      "    transition: ${2:fade}"
+    ],
+    "description": "Insert dtslides UNM revealjs format settings."
+  },
+  "Image slide heading": {
+    "prefix": "image-slide",
+    "body": [
+      "## ${1:Visual slide} {.image-slide}"
+    ],
+    "description": "Insert an image-focused slide heading."
+  }
+}

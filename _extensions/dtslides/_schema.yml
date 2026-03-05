@@ -1,0 +1,49 @@
+$schema: https://m.canouil.dev/quarto-wizard/assets/schema/v1/extension-schema.json
+
+formats:
+  dtslides-revealjs:
+    slide-number:
+      type: [boolean, string]
+      default: true
+      description: Show slide numbers (for example true or c/t).
+    code-copy:
+      type: boolean
+      default: false
+      description: Enable copy buttons on code blocks.
+    margin:
+      type: number
+      default: 0.10
+      description: Slide margin ratio.
+    html-math-method:
+      type: string
+      default: mathjax
+      enum: [mathjax, katex]
+      description: Math rendering engine for HTML output.
+
+classes:
+  small-slide:
+    description: Reduced font size for dense content slides.
+  tiny-slide:
+    description: Extra small font size for dense reference material.
+  quote-slide:
+    description: Centered quote-oriented slide styling.
+  image-slide:
+    description: Minimal chrome style for image-focused slides.
+  section-slide:
+    description: Large centered section divider slide style.
+  slide-code:
+    description: Styling optimized for code-heavy slides.
+  large-image-slide:
+    description: Full-height image layout.
+  scrollable:
+    description: Enable vertical scrolling on the slide.
+  alert:
+    description: Highlighted alert text style.
+  warning:
+    description: Warning emphasis text style.
+  callout-example:
+    description: Custom example callout style.
+  callout-question:
+    description: Custom question callout style.
+  callout-insight:
+    description: Custom insight callout style.

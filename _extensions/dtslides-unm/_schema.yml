@@ -1,0 +1,48 @@
+$schema: https://m.canouil.dev/quarto-wizard/assets/schema/v1/extension-schema.json
+
+formats:
+  dtslides-unm-revealjs:
+    width:
+      type: number
+      default: 1050
+      description: Presentation width in pixels.
+    height:
+      type: number
+      default: 700
+      description: Presentation height in pixels.
+    logo:
+      type: string
+      description: Path to logo shown in the slide chrome.
+      completion:
+        type: file
+    slide-number:
+      type: [boolean, string]
+      default: true
+      description: Show slide numbers (for example true or c/t).
+    code-copy:
+      type: boolean
+      default: false
+      description: Enable copy buttons on code blocks.
+    margin:
+      type: number
+      default: 0.10
+      description: Slide margin ratio.
+    html-math-method:
+      type: string
+      default: mathjax
+      enum: [mathjax, katex]
+      description: Math rendering engine for HTML output.
+
+classes:
+  section-slide:
+    description: Large centered section divider slide style.
+  image-slide:
+    description: Minimal chrome style for image-focused slides.
+  scrollable:
+    description: Enable vertical scrolling on the slide.
+  callout-example:
+    description: Custom example callout style.
+  callout-question:
+    description: Custom question callout style.
+  callout-insight:
+    description: Custom insight callout style.
