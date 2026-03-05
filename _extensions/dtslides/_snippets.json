@@ -1,0 +1,19 @@
+{
+  "Academic theme format": {
+    "prefix": "format",
+    "body": [
+      "format:",
+      "  dtslides-revealjs:",
+      "    slide-number: ${1|true,c/t|}",
+      "    transition: ${2:fade}"
+    ],
+    "description": "Insert dtslides academic revealjs format settings."
+  },
+  "Section slide heading": {
+    "prefix": "section-slide",
+    "body": [
+      "## ${1:Section title} {.section-slide}"
+    ],
+    "description": "Insert a section-divider slide heading."
+  }
+}
