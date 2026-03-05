@@ -1,6 +1,6 @@
 {
   "UNM theme format": {
-    "prefix": "unm-theme",
+    "prefix": "format",
     "body": [
       "format:",
       "  dtslides-unm-revealjs:",
