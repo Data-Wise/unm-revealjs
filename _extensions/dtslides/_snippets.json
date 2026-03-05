@@ -1,6 +1,6 @@
 {
   "Academic theme format": {
-    "prefix": "academic-theme",
+    "prefix": "format",
     "body": [
       "format:",
       "  dtslides-revealjs:",
